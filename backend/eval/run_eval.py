@@ -4,7 +4,7 @@ Each question in questions.jsonl has an `answer_phrase` copied from the passage 
 A retrieved chunk is relevant if it contains that phrase (after normalising quotes, dashes and
 spaces), so the metric does not depend on how the documents were chunked.
 
-    python -m eval.run_eval              # from backend/, with the corpus ingested
+    python -m eval.run_eval              # from backend/, with the corpus ingested (see docs/evaluation.md)
 
 Writes eval/results.json and prints a Markdown table (recall@1/3/6, MRR@10, latency) per mode.
 """
@@ -73,9 +73,9 @@ def evaluate(questions: list[dict], label: str, mode: str, use_rerank: bool) -> 
 def main() -> None:
     questions = load_questions()
     check_phrases(questions)
-    for q in questions[:3]:  # warm up the embedding model and caches so latency is steady-state
+    for q in questions:  # load the models and cache the question embeddings, so latency is steady-state
         search(q["question"], "vector", 1)
-    results = [evaluate(questions, mode) for mode in MODES]
+    results = [evaluate(questions, *config) for config in CONFIGS]
     (HERE / "results.json").write_text(json.dumps({"questions": len(questions), "results": results}, indent=2))
 
     cols = ["recall@1", "recall@3", "recall@6", f"mrr@{DEPTH}", "p50_ms", "p95_ms"]

@@ -5,5 +5,4 @@ __pycache__/
 .ruff_cache/
 data/uploads/
 data/corpus/
-backend/eval/results.json
 *.pdf

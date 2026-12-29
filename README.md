@@ -22,6 +22,10 @@ This is general guidance, not legal, medical or financial advice. It never predi
 
 Built with FastAPI, PostgreSQL with pgvector, Redis, fastembed and Docker Compose. Any OpenAI-compatible model works, including Gemini, Groq and Ollama, by changing `.env`.
 
+## How well search works
+
+On 42 questions about six public Medicare guides, the default search (vector plus reranker) had the answer in its top 6 results for 93% of them. Keyword search alone managed 48%. See [the evaluation](docs/evaluation.md) for all five setups, the limits and how to repeat it.
+
 ## Run it
 
 You need Docker Desktop.

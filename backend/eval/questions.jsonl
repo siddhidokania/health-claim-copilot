@@ -1,0 +1,42 @@
+{"id": 1, "type": "paraphrase", "question": "How do I enroll in Medicare if my kidneys have failed and I'm on dialysis?", "answer_phrase": "Form CMS-2728"}
+{"id": 2, "type": "paraphrase", "question": "How much therapy per week do I need to qualify for partial hospitalization for mental health?", "answer_phrase": "at least 20 hours of therapeutic services per week"}
+{"id": 3, "type": "paraphrase", "question": "Will Medicare pay for my health care if I get sick on a trip abroad?", "answer_phrase": "traveling outside the U.S."}
+{"id": 4, "type": "paraphrase", "question": "Is my drug plan allowed to change which medicines it covers in the middle of the year?", "answer_phrase": "formularies at any time"}
+{"id": 5, "type": "paraphrase", "question": "Who should I call if I think someone is committing prescription drug fraud?", "answer_phrase": "1-877-7SAFERX"}
+{"id": 6, "type": "paraphrase", "question": "How long can a hospice patient stay in a facility so their family caregiver can rest?", "answer_phrase": "up to 5 days each time"}
+{"id": 7, "type": "paraphrase", "question": "Does Medicare pay for therapy to help me get dressed and bathe on my own?", "answer_phrase": "activities of daily living"}
+{"id": 8, "type": "paraphrase", "question": "Which organ transplants are covered?", "answer_phrase": "heart, lung, kidney, pancreas, intestine, and liver transplants"}
+{"id": 9, "type": "paraphrase", "question": "If two doctors disagree about surgery, will Medicare pay for another opinion?", "answer_phrase": "third opinion"}
+{"id": 10, "type": "paraphrase", "question": "Do free drug samples from my doctor or a pharmacy discount card count as drug coverage?", "answer_phrase": "Doctor samples, discount cards"}
+{"id": 11, "type": "paraphrase", "question": "Can I get reimbursed for prescriptions I paid for before my drug plan started?", "answer_phrase": "LI NET"}
+{"id": 12, "type": "paraphrase", "question": "Is there a limit on how many days of opioid pain pills I get the first time?", "answer_phrase": "7-day supply"}
+{"id": 13, "type": "paraphrase", "question": "Do opioid safety reviews apply to someone who has sickle cell disease or is in hospice?", "answer_phrase": "sickle cell disease"}
+{"id": 14, "type": "paraphrase", "question": "How often does my doctor need to rewrite the prescription for diabetes test strips?", "answer_phrase": "every 12 months"}
+{"id": 15, "type": "paraphrase", "question": "What shots are covered to lower infection risk for someone with diabetes?", "answer_phrase": "pneumococcal, Hepatitis B"}
+{"id": 16, "type": "paraphrase", "question": "What is the weekly limit on home health aide and skilled nursing hours?", "answer_phrase": "28 or fewer hours each week"}
+{"id": 17, "type": "paraphrase", "question": "Will a nurse visit at home be covered if it's only for a blood draw?", "answer_phrase": "only having blood drawn"}
+{"id": 18, "type": "paraphrase", "question": "What notice should I get if Medicare probably won't pay for a home health service?", "answer_phrase": "Advance Beneficiary Notice of Noncoverage"}
+{"id": 19, "type": "paraphrase", "question": "What does PACE stand for and what kind of plan is it?", "answer_phrase": "All-inclusive Care for the Elderly"}
+{"id": 20, "type": "paraphrase", "question": "Once I choose hospice, is care for other health problems still covered?", "answer_phrase": "not related to your terminal illness"}
+{"id": 21, "type": "paraphrase", "question": "How can I get Medicare materials in braille or large print?", "answer_phrase": "braille"}
+{"id": 22, "type": "paraphrase", "question": "How do I stop receiving the printed handbook in the mail?", "answer_phrase": "go-digital"}
+{"id": 23, "type": "paraphrase", "question": "Are IV poles and tubing for infusion drugs at home covered?", "answer_phrase": "IV poles"}
+{"id": 24, "type": "paraphrase", "question": "Could a tubeless insulin pump cost more than the $35 insulin cap?", "answer_phrase": "patch pumps"}
+{"id": 25, "type": "paraphrase", "question": "Can I talk to someone at Medicare in a language other than English?", "answer_phrase": "interpreter"}
+{"id": 26, "type": "paraphrase", "question": "What does 'primary care doctor' mean?", "answer_phrase": "The doctor you go to first for most health problems"}
+{"id": 27, "type": "paraphrase", "question": "Does Medicare ever cover an ambulance ride to a hospital in another country?", "answer_phrase": "foreign hospital"}
+{"id": 28, "type": "paraphrase", "question": "Does hospice include emotional support for my family after a death?", "answer_phrase": "grief counseling"}
+{"id": 29, "type": "paraphrase", "question": "Can I challenge my plan's decision to limit where I fill opioid prescriptions?", "answer_phrase": "right to appeal if you disagree"}
+{"id": 30, "type": "paraphrase", "question": "When can I switch Medicare drug plans each fall?", "answer_phrase": "October 15"}
+{"id": 31, "type": "exact", "question": "IRMAA income threshold", "answer_phrase": "$109,000"}
+{"id": 32, "type": "exact", "question": "Medicare Prescription Payment Plan", "answer_phrase": "spreading them across the calendar year"}
+{"id": 33, "type": "exact", "question": "Medigap Open Enrollment Period", "answer_phrase": "6-month period begins the first month"}
+{"id": 34, "type": "exact", "question": "General Enrollment Period dates", "answer_phrase": "January 1-March 31"}
+{"id": 35, "type": "exact", "question": "QMB program billing", "answer_phrase": "aren't allowed to bill you"}
+{"id": 36, "type": "exact", "question": "Part A lifetime reserve days", "answer_phrase": "total of 60 reserve days"}
+{"id": 37, "type": "exact", "question": "homebound definition home health", "answer_phrase": "trouble leaving your home without help"}
+{"id": 38, "type": "exact", "question": "face-to-face encounter home health", "answer_phrase": "face-to-face encounter with you"}
+{"id": 39, "type": "exact", "question": "Part D out-of-pocket cap 2026", "answer_phrase": "$2,100"}
+{"id": 40, "type": "exact", "question": "Medicare Advantage Open Enrollment Period", "answer_phrase": "switch to Original Medicare (and join a separate Medicare drug plan)"}
+{"id": 41, "type": "exact", "question": "Hospice Election Statement", "answer_phrase": "must be completed before you get any hospice services"}
+{"id": 42, "type": "exact", "question": "therapeutic shoes diabetes", "answer_phrase": "extra-depth or custom-molded shoes"}
